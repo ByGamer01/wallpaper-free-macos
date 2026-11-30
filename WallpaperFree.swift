@@ -1,5 +1,5 @@
-// Fondo: video en bucle como fondo de escritorio, en todas las pantallas.
-// Uso: Fondo [ruta-al-video]  (sin ruta: usa el último elegido o pregunta)
+// Wallpaper Free: video en bucle como fondo de escritorio, en todas las pantallas.
+// Uso: WallpaperFree [ruta-al-video]  (sin ruta: usa el último elegido o pregunta)
 import AppKit
 import AVFoundation
 
@@ -11,7 +11,7 @@ final class App: NSObject, NSApplicationDelegate {
 
     func applicationDidFinishLaunching(_ n: Notification) {
         status = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
-        status.button?.image = NSImage(systemSymbolName: "play.rectangle", accessibilityDescription: "Fondo")
+        status.button?.image = NSImage(systemSymbolName: "play.rectangle", accessibilityDescription: "Wallpaper Free")
         let menu = NSMenu()
         menu.addItem(withTitle: "Elegir vídeo…", action: #selector(choose), keyEquivalent: "")
         menu.addItem(.separator())
